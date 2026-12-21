@@ -1,0 +1,25 @@
+# Uploaded files (profile photos, course resources)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+config/config.local.php
+
+# Dependencies (none required, kept for safety)
+vendor/
+node_modules/
+
+# Logs and caches
+*.log
+cache/
+tmp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
